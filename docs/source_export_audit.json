@@ -1,0 +1,108 @@
+{
+  "source_file": "online_retail_II.xlsx",
+  "source_size_bytes": 45622278,
+  "source_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "exported_at_utc": "2026-12-23T01:00:13.781813+00:00",
+  "python_version": "3.9.6",
+  "openpyxl_version": "3.1.5",
+  "csv_columns": [
+    "source_file",
+    "source_sheet",
+    "source_row",
+    "invoice",
+    "stock_code",
+    "description",
+    "quantity",
+    "invoice_date",
+    "price",
+    "customer_id",
+    "country"
+  ],
+  "csv_encoding": "UTF-8",
+  "csv_delimiter": ",",
+  "csv_null_marker": "\\N",
+  "serialization": "ISO dates/times; str() numeric values; original text retained",
+  "blank_row_rule": "Skip only rows where all eight source cells are None; log count and retain original row references.",
+  "sheets": [
+    {
+      "sheet": "Year 2009-2010",
+      "reported_dimensions": "A1:H525462",
+      "expected_records": 525461,
+      "exported_records": 525461,
+      "fully_blank_rows_skipped": 0,
+      "missing_values_by_column": {
+        "Invoice": 0,
+        "StockCode": 0,
+        "Description": 2928,
+        "Quantity": 0,
+        "InvoiceDate": 0,
+        "Price": 0,
+        "Customer ID": 107927,
+        "Country": 0
+      },
+      "cell_types": {
+        "int": 1909119,
+        "str": 1138312,
+        "datetime": 525461,
+        "float": 519941,
+        "NoneType": 110855
+      },
+      "excel_error_cells": 0,
+      "last_exported_source_row": 525462,
+      "headers": [
+        "Invoice",
+        "StockCode",
+        "Description",
+        "Quantity",
+        "InvoiceDate",
+        "Price",
+        "Customer ID",
+        "Country"
+      ],
+      "count_matches_reference": true
+    },
+    {
+      "sheet": "Year 2010-2011",
+      "reported_dimensions": "A1:H541911",
+      "expected_records": 541910,
+      "exported_records": 541910,
+      "fully_blank_rows_skipped": 0,
+      "missing_values_by_column": {
+        "Invoice": 0,
+        "StockCode": 0,
+        "Description": 1454,
+        "Quantity": 0,
+        "InvoiceDate": 0,
+        "Price": 0,
+        "Customer ID": 135080,
+        "Country": 0
+      },
+      "cell_types": {
+        "int": 1972900,
+        "str": 1146530,
+        "datetime": 541910,
+        "float": 537406,
+        "NoneType": 136534
+      },
+      "excel_error_cells": 0,
+      "last_exported_source_row": 541911,
+      "headers": [
+        "Invoice",
+        "StockCode",
+        "Description",
+        "Quantity",
+        "InvoiceDate",
+        "Price",
+        "Customer ID",
+        "Country"
+      ],
+      "count_matches_reference": true
+    }
+  ],
+  "exported_total": 1067371,
+  "csv_sha256": "89fcc3ecd080d68bd4d8c51cb0164032729fc7c4cd41124c81e32624033833e3",
+  "csv_size_bytes": 140418368,
+  "source_unchanged": true,
+  "csv_record_counts_verified": true,
+  "status": "COUNTS_MATCH_REVIEW_BEFORE_IMPORT"
+}
