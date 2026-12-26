@@ -6,6 +6,13 @@ The project examines whether headline growth reflects stronger identified-custom
 
 Reproduction instructions: [Database setup and reporting exports](docs/reproduction.md).
 
+## Deliverables
+
+- [Executive brief](docs/executive_brief.md)
+- [Management presentation](presentations/Retail_Sales_and_Customer_Strategy_Management_Review.pptx)
+- [Reproduction instructions](docs/reproduction.md)
+- [Excel refresh and validation](docs/excel_refresh.md)
+
 ## Current status
 
 Core SQL analysis, Excel reporting, and the illustrative scenario and break-even model are complete. Workbook refresh verification passed all 25 controls. Public reporting materials, complete reproduction instructions, and the executive brief remain in progress.
