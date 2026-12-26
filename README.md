@@ -6,7 +6,7 @@ The project examines whether headline growth reflects stronger identified-custom
 
 ## Current status
 
-Core SQL analysis and Excel reporting are complete. Decision scenarios, final refresh documentation, and presentation materials remain in progress.
+Core SQL analysis, Excel reporting, and the illustrative scenario and break-even model are complete. Workbook refresh verification passed all 25 controls. Public reporting materials, complete reproduction instructions, and the executive brief remain in progress.
 
 ## Data and tools
 
@@ -78,8 +78,7 @@ Historical account declines are not estimates of recoverable sales. Costs and ma
 
 ## Remaining work
 
-- Complete an illustrative scenario and break-even model with clearly labeled assumptions.
-- Document and verify the reporting refresh process.
+- Document database setup, SQL execution, and reporting exports.
 - Prepare public reporting materials and an executive brief.
 - Finalize reproduction instructions and the project walkthrough.
 
