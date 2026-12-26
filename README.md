@@ -85,10 +85,17 @@ First observed purchase does not necessarily mean customer acquisition. Inactivi
 
 Historical account declines are not estimates of recoverable sales. Costs and margins are unavailable, and no campaign impact or realized ROI is claimed.
 
-## Remaining work
+## Visual previews
 
-- Add aggregate visual previews to the README.
-- Finalize the project interview walkthrough.
+Previews from the management presentation.
+
+![Performance overview](images/performance_overview.png)
+
+![Illustrative decision sensitivity](images/decision_sensitivity.png)
+
+## Interview preparation
+
+[Project walkthrough and interview questions](docs/interview_walkthrough.md)
 
 ## Attribution
 

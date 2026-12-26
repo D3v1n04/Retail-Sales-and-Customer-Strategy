@@ -18,3 +18,5 @@ __pycache__/
 /excel/*.xlsx
 /excel/*.xlsm
 /excel/~$*
+
+/retail_portfolio_closeout.zip
