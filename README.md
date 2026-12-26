@@ -4,6 +4,8 @@ A PostgreSQL and Excel analysis of retail sales performance, customer purchasing
 
 The project examines whether headline growth reflects stronger identified-customer activity and where the retailer should focus further review.
 
+Reproduction instructions: [Database setup and reporting exports](docs/reproduction.md).
+
 ## Current status
 
 Core SQL analysis, Excel reporting, and the illustrative scenario and break-even model are complete. Workbook refresh verification passed all 25 controls. Public reporting materials, complete reproduction instructions, and the executive brief remain in progress.
@@ -60,7 +62,7 @@ The increase remained positive under a later-calendar-day invoice definition and
 
 | Location | Contents |
 | --- | --- |
-| sql/ | 34 numbered analysis and reporting scripts |
+| sql/ | 37 numbered analysis and reporting scripts |
 | scripts/ | Source workbook export utility |
 | docs/ | Source export audit and supporting documentation |
 | business_findings_checkpoint_01.md | Earlier findings checkpoint |
