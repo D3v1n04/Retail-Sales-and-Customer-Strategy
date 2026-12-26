@@ -91,9 +91,8 @@ Historical account declines are not estimates of recoverable sales. Costs and ma
 
 ## Remaining work
 
-- Document database setup, SQL execution, and reporting exports.
-- Prepare public reporting materials and an executive brief.
-- Finalize reproduction instructions and the project walkthrough.
+- Add aggregate visual previews to the README.
+- Finalize the project interview walkthrough.
 
 ## Attribution
 
