@@ -95,5 +95,3 @@ Historical account declines are not estimates of recoverable sales. Costs and ma
 
 Source: UCI Machine Learning Repository, Online Retail II.
 DOI: 10.24432/C5CG6D.
-
-Independent portfolio project by Devin Lee.
