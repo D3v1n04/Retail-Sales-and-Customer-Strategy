@@ -15,7 +15,11 @@ Reproduction instructions: [Database setup and reporting exports](docs/reproduct
 
 ## Current status
 
-Core SQL analysis, Excel reporting, and the illustrative scenario and break-even model are complete. Workbook refresh verification passed all 25 controls. Public reporting materials, complete reproduction instructions, and the executive brief remain in progress.
+Core SQL analysis, Excel reporting, the illustrative decision model,
+executive brief, and management presentation are complete. All 25
+workbook controls passed after refresh. Reporting exports 35–37 were
+verified in the project PostgreSQL database. Reproduction instructions
+are documented. An independent clean-database rebuild remains unverified.
 
 ## Data and tools
 
