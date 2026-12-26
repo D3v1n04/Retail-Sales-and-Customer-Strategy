@@ -100,3 +100,8 @@ Previews from the management presentation.
 ## Interview preparation
 
 [Project walkthrough and interview questions](docs/interview_walkthrough.md)
+
+## Attribution
+
+Source: UCI Machine Learning Repository, Online Retail II.
+DOI: 10.24432/C5CG6D.
